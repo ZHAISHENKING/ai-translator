@@ -1,0 +1,414 @@
+# Translation Agent .gitignore
+# ====================================
+
+# 敏感信息和配置文件
+# ==================
+.env
+.env.api
+.env.local
+.env.*.local
+.env.production
+.env.staging
+*.key
+*.pem
+*.p12
+*.crt
+*.cer
+config/secrets.yaml
+config/production.yaml
+
+# API密钥和认证文件
+api_keys.txt
+credentials.json
+auth_tokens.txt
+
+# Python相关
+# ===========
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+Pipfile.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+poetry.lock
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+pdm.lock
+#   pdm stores project-wide configurations in .pdm.toml, but it is recommended to not include it
+#   in version control.
+#   https://pdm.fming.dev/#use-with-ide
+.pdm.toml
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# IDE和编辑器
+# ============
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# 操作系统相关
+# ============
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+*.bak
+*.swp
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# 日志和临时文件
+# ==============
+logs/
+*.log
+*.log.*
+log_*.txt
+error.log
+access.log
+debug.log
+app.log
+server.log
+
+# 临时和缓存文件
+tmp/
+temp/
+cache/
+.cache/
+*.tmp
+*.temp
+*.cache
+
+# 数据库文件
+# ==========
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+data.json
+*.dump
+*.sql.gz
+
+# 上传和媒体文件
+# ==============
+uploads/
+media/
+static/media/
+user_uploads/
+*.jpeg
+*.jpg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.ico
+*.mp4
+*.mp3
+*.wav
+*.avi
+*.mov
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.zip
+*.rar
+*.tar.gz
+*.7z
+
+# 备份文件
+# ========
+*.bak
+*.backup
+*.old
+*_backup
+*_old
+*.orig
+
+# Node.js (如果有前端组件)
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+.yarn/
+
+# Docker相关
+# ==========
+.dockerignore.bak
+docker-compose.override.yml
+
+# Kubernetes
+# ==========
+k8s-secrets.yaml
+*.kubeconfig
+
+# 监控和分析
+# ==========
+.coverage
+coverage/
+*.profile
+*.pstats
+*.trace
+
+# 本地开发文件
+# ============
+local_config.py
+local_settings.py
+dev_config.json
+test_config.json
+playground.py
+scratch.py
+debug.py
+temp_*.py
+test_*.py.tmp
+
+# 项目特定忽略
+# ============
+# 测试生成的文件
+test_output/
+test_results/
+integration_test_data/
+
+# 模型文件（如果有本地模型）
+models/
+*.model
+*.pkl
+*.h5
+*.pb
+
+# 文档生成文件
+docs/build/
+docs/source/_build/
+_build/
+
+# 部署相关
+# ========
+deploy.log
+deployment/secrets/
+nginx/ssl/
+ssl/
+
+# 工具和脚本生成的文件
+# ==================
+.benchmark
+.profiling
+memory_profiler_*.dat
+line_profiler_*.txt
+
+# 保留重要文件的说明
+# ==================
+# 以下文件应该被保留在版本控制中：
+# - .env.example (配置示例)
+# - requirements.txt (依赖列表)
+# - pyproject.toml (项目配置)
+# - setup.py (安装脚本)
+# - Dockerfile (容器配置)
+# - docker-compose.yml (编排配置)
+# - README.md (项目说明)
+# - CHANGELOG.md (变更日志)
+# - 所有源代码文件 (.py)
+# - 测试文件 (tests/)
+# - 文档文件 (docs/)
+# - 部署配置模板 (deployment/templates/)
